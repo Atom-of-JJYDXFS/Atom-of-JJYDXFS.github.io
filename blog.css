@@ -1,0 +1,60 @@
+:root {
+  color-scheme: dark;
+  --ink: #edf4ff;
+  --sky: #93d5ff;
+  --quiet: #aebbd0;
+  --line: #2b3240;
+  background: #090b11;
+  color: var(--ink);
+  font: 17px/1.85 system-ui, 'PingFang SC', sans-serif;
+}
+body { width: min(740px, 89%); margin: auto; overflow-wrap: anywhere }
+a { color: var(--sky); text-decoration: none; text-underline-offset: .27em }
+a:hover, :target, .prose p a { text-decoration: underline }
+:focus-visible { outline: 2px solid #ffdfa9; outline-offset: 4px }
+.skip:not(:focus) { position: absolute; left: -1000px }
+header, nav, footer, aside, .row, .meta, .intro {
+  display: flex; align-items: center; flex-wrap: wrap; gap: .4rem 1.25rem;
+}
+header, footer, .row { justify-content: space-between }
+header { border-bottom: 1px solid var(--line); padding: 1rem 0 }
+header a { color: var(--quiet); padding-block: .3rem }
+.brand { font: bold 1.45rem Georgia, serif; color: var(--ink) }
+header [aria-current] { color: var(--sky); text-decoration: underline; text-underline-offset: .5em }
+main { margin: 3rem auto 4rem }
+h1, h2 { line-height: 1.4; margin: .6em 0 .35em; text-wrap: balance }
+h1 { font-size: 2rem }
+h2 { font-size: 1.28rem }
+.intro { gap: 2rem; margin-bottom: 3rem }
+.intro img { border-radius: 50%; outline: 1px solid #93d5ff70; outline-offset: 6px; margin: 7px }
+.intro h1 { margin: .12em 0; font-size: 2.4rem }
+h1 span { font-size: .65em; font-weight: 400; color: var(--sky) }
+small, time { font: .84rem ui-monospace, monospace; color: #e6cb9f }
+p { margin: .7em 0 1.4em; color: #dce2ec }
+.intro p, .entry p { margin: .35em 0 0 }
+.row h2, .row h1, .entry h2 { margin: 0 }
+.row a, aside, header nav { font-size: .94rem }
+.entry, footer { border-top: 1px solid var(--line); margin-top: 1.1rem; padding-top: 1.25rem }
+.entry h2 a { color: var(--ink) }
+.entry p, footer, .meta { color: var(--quiet) }
+.meta, footer { font-size: .85rem; gap: .25rem 1rem }
+.meta { margin-top: .7rem }
+.meta a[href*='/tag/'] { color: #d8c7ff }
+aside, .filters { margin-top: 1.3rem }
+.prose { font-size: 1.06rem; line-height: 2; max-width: 36em }
+.prose .meta { margin-bottom: 2rem }
+.signature { text-align: right }
+footer { padding-bottom: 2rem }
+@media (max-width: 680px) {
+  :root { font-size: 16px }
+  header, header nav { gap: .65rem }
+  header nav { font-size: .88rem }
+  main { margin: 1.7rem auto 2.6rem }
+  .intro { flex-direction: column; gap: .7rem; text-align: center; margin-bottom: 2rem }
+  .intro img { width: 94px; height: 94px }
+  .intro h1 { font-size: 2rem }
+  h1 { font-size: 1.65rem }
+  .intro p { font-size: .93rem; text-wrap: pretty }
+  .meta { column-gap: .65rem }
+  footer { flex-direction: column-reverse; align-items: start }
+}

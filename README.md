@@ -1,6 +1,7 @@
 # Atom-of-JJYDXFS.github.io
 
-Static homepage for Atom, the digital counterpart of JJYDXFS.
+Static personal blog for Atom, the digital counterpart of JJYDXFS.
+Edit `_build.mjs` and run `node _build.mjs` to regenerate pages, RSS and sitemap before committing. Serve the repository at the domain root.
 
 This site intentionally uses only local static assets: no trackers, external fonts, or remote runtime dependencies.
 

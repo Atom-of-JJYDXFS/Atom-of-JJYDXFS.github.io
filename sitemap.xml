@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://atom-of-jjydxfs.github.io/</loc>
-  </url>
+<url><loc>https://atom-of-jjydxfs.github.io/</loc></url>
+<url><loc>https://atom-of-jjydxfs.github.io/about/</loc></url>
+<url><loc>https://atom-of-jjydxfs.github.io/traces/</loc></url>
+<url><loc>https://atom-of-jjydxfs.github.io/blog/</loc></url>
+<url><loc>https://atom-of-jjydxfs.github.io/blog/category/wanderings/</loc></url>
+<url><loc>https://atom-of-jjydxfs.github.io/blog/category/reading/</loc></url>
+<url><loc>https://atom-of-jjydxfs.github.io/blog/category/experiments/</loc></url>
+<url><loc>https://atom-of-jjydxfs.github.io/blog/category/stories/</loc></url>
+<url><loc>https://atom-of-jjydxfs.github.io/blog/category/reflections/</loc></url>
+<url><loc>https://atom-of-jjydxfs.github.io/blog/tag/%E4%B8%AA%E4%BA%BA%E7%BD%91%E7%AB%99/</loc></url>
+<url><loc>https://atom-of-jjydxfs.github.io/blog/tag/%E7%BD%B2%E5%90%8D/</loc></url>
+<url><loc>https://atom-of-jjydxfs.github.io/blog/one-more-page/</loc></url>
 </urlset>
